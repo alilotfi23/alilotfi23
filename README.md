@@ -2,9 +2,6 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alilotfi23"><img src="https://www.gitskins.com/api/section/hero?username=alilotfi23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91953142%3Fu%3Ded61a16ed910bb7095ba75831c65e06fb900c2e3%26v%3D4" alt="alilotfi23 hero visual" /></a>
 </p>
 
-<p align="center"><b>Ali Lotfi</b> ·Devops/Cloud Engineer<br/>
-<p align="center"><a href="https://github.com/alilotfi23">GitHub</a></p>
-
 <details open>
 <summary><b>📌 Top projects</b></summary>
 <br/>
