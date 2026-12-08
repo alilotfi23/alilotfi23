@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">Featured engineering projects</title>
+<desc id="desc">Animated terminal tree listing six public engineering repositories and their focus.</desc>
+<defs><clipPath id="typing"><rect x="221" y="58" width="320" height="25"><animate attributeName="width" from="0" to="320" dur="1.15s" fill="freeze"/></rect></clipPath></defs>
+<style>
+.line{animation:appear .24s both;animation-delay:var(--delay)}.cursor{animation:blink 1s step-end infinite}.done{animation:appear .3s 3.5s both}@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.line,.cursor,.done{animation:none}.command{clip-path:none}}
+</style>
+<rect x="1" y="1" width="898" height="338" rx="11" fill="#282c34" stroke="#424854"/>
+<path d="M12 1H888Q899 1 899 12V39H1V12Q1 1 12 1Z" fill="#353b45"/>
+<g><circle cx="23" cy="20" r="6" fill="#ff605c"/><circle cx="43" cy="20" r="6" fill="#ffbd44"/><circle cx="63" cy="20" r="6" fill="#00ca4e"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="450" y="25" text-anchor="middle" fill="#abb2bf" font-size="13">featured-projects — zsh</text>
+<text x="25" y="77" fill="#98c379" font-size="16">alilotfi23@github</text><text x="190" y="77" fill="#61afef" font-size="16">~ $</text>
+<text class="command" clip-path="url(#typing)" x="221" y="77" fill="#e5e9f0" font-size="16">tree ~/featured-projects -L 1</text>
+<g class="line" style="--delay:1.2s"><text x="25" y="107" fill="#61afef" font-size="16" font-weight="bold">~/featured-projects</text></g>
+<g class="line" style="--delay:1.48s"><text x="25" y="135" fill="#687180" font-size="16">├──</text><text x="72" y="135" fill="#98c379" font-size="16">aws-solution-architect</text><text x="525" y="135" fill="#abb2bf" font-size="15">[ AWS / Terraform ]</text></g>
+<g class="line" style="--delay:1.76s"><text x="25" y="162" fill="#687180" font-size="16">├──</text><text x="72" y="162" fill="#98c379" font-size="16">terraform-packer-ansible-vsphere</text><text x="525" y="162" fill="#abb2bf" font-size="15">[ vSphere / IaC ]</text></g>
+<g class="line" style="--delay:2.04s"><text x="25" y="189" fill="#687180" font-size="16">├──</text><text x="72" y="189" fill="#98c379" font-size="16">Terraform-JCasC-K8s</text><text x="525" y="189" fill="#abb2bf" font-size="15">[ Jenkins / Kubernetes ]</text></g>
+<g class="line" style="--delay:2.32s"><text x="25" y="216" fill="#687180" font-size="16">├──</text><text x="72" y="216" fill="#98c379" font-size="16">jenkins-K8s</text><text x="525" y="216" fill="#abb2bf" font-size="15">[ CI/CD / Kubernetes ]</text></g>
+<g class="line" style="--delay:2.60s"><text x="25" y="243" fill="#687180" font-size="16">├──</text><text x="72" y="243" fill="#98c379" font-size="16">Jenkins-Automation</text><text x="525" y="243" fill="#abb2bf" font-size="15">[ Terraform / Ansible ]</text></g>
+<g class="line" style="--delay:2.88s"><text x="25" y="270" fill="#687180" font-size="16">└──</text><text x="72" y="270" fill="#98c379" font-size="16">OptimaWatch</text><text x="525" y="270" fill="#abb2bf" font-size="15">[ System monitoring ]</text></g>
+<g class="done"><path d="M25 292H875" stroke="#3e4451"/><text x="25" y="316" font-size="14" fill="#abb2bf">6 repositories</text><text x="875" y="316" text-anchor="end" font-size="14" fill="#98c379">exit 0</text><rect class="cursor" x="155" y="303" width="8" height="16" fill="#98c379"/></g>
+</g></svg>
