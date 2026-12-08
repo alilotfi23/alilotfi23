@@ -1,64 +1,80 @@
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alilotfi23"><img src="https://www.gitskins.com/api/section/hero?username=alilotfi23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91953142%3Fu%3Ded61a16ed910bb7095ba75831c65e06fb900c2e3%26v%3D4" alt="alilotfi23 hero visual" /></a>
+  <img src="./assets/engineering-hero.svg" width="100%" alt="Ali Lotfi — DevOps and Infrastructure Engineering"/>
 </p>
-
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=alilotfi23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91953142%3Fu%3Ded61a16ed910bb7095ba75831c65e06fb900c2e3%26v%3D4" alt="alilotfi23 projects visual" />
+  <a href="https://github.com/alilotfi23?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=111827" alt="Projects"/></a>
+  <a href="https://github.com/alilotfi23?tab=followers"><img src="https://img.shields.io/github/followers/alilotfi23?style=flat-square&logo=github&label=Followers&color=60a5fa&labelColor=111827" alt="Followers"/></a>
+  <img src="https://img.shields.io/badge/Focus-Infrastructure%20as%20Code-2dd4bf?style=flat-square&labelColor=111827" alt="Infrastructure as Code"/>
 </p>
 
-- [aws-solution-architect](https://github.com/alilotfi23/aws-solution-architect) · ★ 6 — terraform code for aws solution architect services
-- [terraform-packer-ansible-vsphere](https://github.com/alilotfi23/terraform-packer-ansible-vsphere) · ★ 5 — Terraform Vsphere module 
-- [OptimaWatch](https://github.com/alilotfi23/OptimaWatch) · ★ 5 — OptimaWatch is a real-time system performance tracking application designed to monitor key metrics s
-- [Terraform-JCasC-K8s](https://github.com/alilotfi23/Terraform-JCasC-K8s) · ★ 4 — Deploying Jenkins(JCasC) on Kubernetes with Helm and Terraform
-- [jenkins-K8s](https://github.com/alilotfi23/jenkins-K8s) · ★ 3 — Deployment on Kubernetes Cluster using Jenkins CI/CD Project
-- [Jenkins-Automation](https://github.com/alilotfi23/Jenkins-Automation) · ★ 3 — Jenkins fully Automation process with terrafrom and ansible
+## 01 / Engineering profile
 
-</details>
+I build infrastructure automation, cloud-native deployment workflows and tools for operating reliable systems. My public projects explore the intersection of **DevOps, cloud infrastructure, platform engineering and observability**.
+
+| Engineering domain | What I build |
+| :--- | :--- |
+| Cloud & virtualization | AWS infrastructure, VMware vSphere, OpenStack |
+| Infrastructure as Code | Reproducible provisioning with Terraform, Ansible and Packer |
+| Platform & delivery | Kubernetes, containers, Jenkins pipelines and GitOps-oriented automation |
+| Observability | System monitoring, performance tracking and operational tooling |
+
+## 02 / GitHub insights
+
+<p align="center"><sub>PUBLIC ENGINEERING ACTIVITY · LIVE DATA</sub></p>
+
+<p align="center">
+  <img width="100%" src="https://www.gitskins.com/api/section/stats?username=alilotfi23&amp;theme=neon" alt="GitHub statistics"/>
+</p>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com?user=alilotfi23&amp;theme=transparent&amp;hide_border=false&amp;border=30455B&amp;background=0B1220&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakNum=F1F5F9&amp;sideNums=F1F5F9&amp;currStreakLabel=2DD4BF&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;border_radius=12" alt="Contribution streak and consistency"/>
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alilotfi23&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=2dd4bf&amp;point=60a5fa&amp;area=true&amp;area_color=2dd4bf&amp;custom_title=Contribution%20activity%20%7C%20Last%2031%20days&amp;radius=12" alt="Contribution activity over the last 31 days"/>
+</p>
+<p align="center">
+  <img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=alilotfi23&amp;theme=neon" alt="Annual contribution heatmap"/>
+</p>
 
 <details>
-<summary><b>🧰 Stack</b></summary>
+<summary><b>Language distribution &amp; repository statistics</b></summary>
 <br/>
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=alilotfi23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91953142%3Fu%3Ded61a16ed910bb7095ba75831c65e06fb900c2e3%26v%3D4" alt="alilotfi23 stack visual" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alilotfi23&amp;show_icons=true&amp;theme=transparent&amp;bg_color=0b1220&amp;title_color=2dd4bf&amp;text_color=cbd5e1&amp;icon_color=60a5fa&amp;border_color=30455b&amp;border_radius=12" alt="GitHub repository statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alilotfi23&amp;layout=compact&amp;langs_count=8&amp;theme=transparent&amp;bg_color=0b1220&amp;title_color=2dd4bf&amp;text_color=cbd5e1&amp;border_color=30455b&amp;border_radius=12" alt="Most used repository languages"/>
 </p>
-
+<sub>Language distribution represents repository code, not individual proficiency. Public activity metrics may be cached by their providers.</sub>
 </details>
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
-<br/>
+## 03 / Featured engineering projects
 
-<b>49</b> public repositories, <b>75</b> stars, <b>2,924</b> contributions in the last year, a longest streak of <b>370</b> days and <b>7</b> followers.
+| Project | Engineering focus | Stars |
+| :--- | :--- | :---: |
+| [AWS Solution Architect](https://github.com/alilotfi23/aws-solution-architect) | AWS services and infrastructure provisioning with Terraform | ![Stars](https://img.shields.io/github/stars/alilotfi23/aws-solution-architect?style=flat-square&color=2dd4bf&label=%E2%98%85) |
+| [Terraform · Packer · Ansible · vSphere](https://github.com/alilotfi23/terraform-packer-ansible-vsphere) | Virtual infrastructure and automated provisioning | ![Stars](https://img.shields.io/github/stars/alilotfi23/terraform-packer-ansible-vsphere?style=flat-square&color=2dd4bf&label=%E2%98%85) |
+| [OptimaWatch](https://github.com/alilotfi23/OptimaWatch) | Real-time system performance monitoring | ![Stars](https://img.shields.io/github/stars/alilotfi23/OptimaWatch?style=flat-square&color=2dd4bf&label=%E2%98%85) |
+| [Terraform JCasC K8s](https://github.com/alilotfi23/Terraform-JCasC-K8s) | Jenkins Configuration as Code, Helm and Kubernetes | ![Stars](https://img.shields.io/github/stars/alilotfi23/Terraform-JCasC-K8s?style=flat-square&color=2dd4bf&label=%E2%98%85) |
+| [Jenkins K8s](https://github.com/alilotfi23/jenkins-K8s) | Kubernetes deployment through CI/CD pipelines | ![Stars](https://img.shields.io/github/stars/alilotfi23/jenkins-K8s?style=flat-square&color=2dd4bf&label=%E2%98%85) |
+| [Jenkins Automation](https://github.com/alilotfi23/Jenkins-Automation) | Automated Jenkins infrastructure with Terraform and Ansible | ![Stars](https://img.shields.io/github/stars/alilotfi23/Jenkins-Automation?style=flat-square&color=2dd4bf&label=%E2%98%85) |
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=alilotfi23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91953142%3Fu%3Ded61a16ed910bb7095ba75831c65e06fb900c2e3%26v%3D4" alt="alilotfi23 stats visual" />
-</p>
+<p align="center"><a href="https://github.com/alilotfi23?tab=repositories">Browse all public repositories →</a></p>
 
-</details>
+## 04 / Technology stack
 
-<details>
-<summary><b>🟩 Activity</b></summary>
-<br/>
+| Domain | Tools |
+| :--- | :--- |
+| Cloud & systems | <img src="https://skillicons.dev/icons?i=aws,linux&theme=dark" alt="AWS, Linux"/> |
+| Infrastructure automation | <img src="https://skillicons.dev/icons?i=terraform,ansible&theme=dark" alt="Terraform, Ansible"/> |
+| Containers & delivery | <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,git&theme=dark" alt="Docker, Kubernetes, Jenkins, GitHub Actions, Git"/> |
+| Development & scripting | <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" alt="Python, Bash"/> |
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=alilotfi23&theme=neon" alt="alilotfi23 contribution activity" />
-</p>
-
-</details>
-
-<details>
-<summary><b>👋 Say hello</b></summary>
-<br/>
+## 05 / Explore more
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=alilotfi23&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F91953142%3Fu%3Ded61a16ed910bb7095ba75831c65e06fb900c2e3%26v%3D4" alt="alilotfi23 social visual" />
+  <a href="https://github.com/alilotfi23?tab=repositories"><img src="https://www.gitskins.com/api/section/projects?username=alilotfi23&amp;theme=neon" width="100%" alt="Public project overview"/></a>
 </p>
 
-</details>
+---
 
-<p align="center"><sub>Ali Lotfi · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=alilotfi23">GitSkins</a></sub></p>
+<p align="center"><b>Automate the repeatable. Observe the critical. Improve continuously.</b></p>
+<p align="center"><sub>Ali Lotfi · Engineering portfolio · <a href="https://github.com/alilotfi23">GitHub</a></sub></p>
