@@ -2,7 +2,7 @@
 <p align="center"><b>DevOps &amp; Cloud Infrastructure Engineer</b></p>
 
 <p align="center">
-  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=alilotfi23&amp;theme=mac&amp;exclude=alilotfi23&amp;scale=0.8&amp;animate=1" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
+  <img src="./assets/dashboard-debian.svg" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
 </p>
 
 <p align="center">I build reproducible infrastructure, automated delivery pipelines<br/>and tools for reliable, observable systems.</p>
