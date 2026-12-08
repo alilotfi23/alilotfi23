@@ -58,7 +58,7 @@ def calendar():
                 values[day] = int(m.group(1).replace(",", ""))
             elif re.search(r"no contributions?", label, re.I):
                 values[day] = 0
-        if len(values) >= 350:
+        if all((START+timedelta(days=i)).isoformat() in values for i in range(365)):
             return values
     except Exception as e:
         print("Public calendar parser:", type(e).__name__)
@@ -93,7 +93,7 @@ def polygon(coords,fill,extra=""):
 
 def build(values, profile, repos, avatar):
     days = [(START+timedelta(days=i), values.get((START+timedelta(days=i)).isoformat(),0)) for i in range(365)]
-    if sum(d.isoformat() in values for d,_ in days) < 350:
+    if sum(d.isoformat() in values for d,_ in days) < 365:
         raise RuntimeError("Calendar incomplete; refusing to publish misleading data")
     base = START - timedelta(days=(START.weekday()+1)%7)
     grid = [((d-base).days//7,(d-base).days%7,v) for d,v in days]
@@ -114,7 +114,7 @@ def build(values, profile, repos, avatar):
     b=[frame(w,h),text(26,29,"CONTRIBUTION ARCADE  /  SPACE PATROL",12,"#60a5fa","700"),text(26,48,"365 DAYS  •  "+f"{total:,}"+" CONTRIBUTIONS",11,"#94a3b8")]
     for col,row,v in grid:
         x=25+col*17.9; y=66+row*18
-        attr=f'class="target" style="animation-delay:{col*0.18:.2f}s"' if v else ""
+        attr=f'class="target" style="animation-delay:{col*0.1846-0.72:.2f}s"' if v else ""
         b.append(f'<rect x="{x:.2f}" y="{y}" width="14" height="14" rx="3" fill="{palette[level(v)]}" {attr}/>')
         if v>=12:
             b.append(f'<circle cx="{x+7:.2f}" cy="{y+7}" r="2" fill="#c1fff1"/>')
@@ -131,13 +131,13 @@ def build(values, profile, repos, avatar):
     b=[frame(w,h,"#1e766e"),text(28,38,"CONTRIBUTION CITY",14,"#2dd4bf","700"),text(28,84,f"{total:,}",39,"#ccfbf1","700"),text(28,105,"contributions / last 365 days",12,"#94a3b8"),text(28,135,f"ACTIVE DAYS  {active}",12,"#5eead4"),text(28,155,f"BUSIEST DAY  {peak}",12,"#5eead4")]
     # Back-to-front painter order; square top with fixed 3D projection.
     for col,row,v in sorted(grid,key=lambda item:(item[0]+item[1],item[0])):
-        x=310+col*11.3-row*10.4; y=155+col*3.1+row*5.2
+        x=310+col*11.3-row*11.3; y=155+col*3.8+row*3.8
         height=4+v*1.35 if peak<=75 else 4+v*(101/max(1,peak))
         ytop=y-height
         top=["#163f45","#1c786e","#23a493","#3fc3b0","#80e8d5"][level(v)]
         left=["#102c35","#13544f","#187367","#219589","#4eb4a7"][level(v)]
         right=["#0f242d","#10433f","#135d55","#19786e","#319d90"][level(v)]
-        p0=(x,ytop);p1=(x+10.4,ytop+5);p2=(x,ytop+10);p3=(x-10.4,ytop+5)
+        p0=(x,ytop);p1=(x+11.1,ytop+3.7);p2=(x,ytop+7.4);p3=(x-11.1,ytop+3.7)
         b.append(polygon([p3,p2,(p2[0],p2[1]+height),(p3[0],p3[1]+height)],left))
         b.append(polygon([p2,p1,(p1[0],p1[1]+height),(p2[0],p2[1]+height)],right))
         b.append(polygon([p0,p1,p2,p3],top,'stroke="#0b1220" stroke-width=".35"'))
