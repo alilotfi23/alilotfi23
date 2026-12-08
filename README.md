@@ -5,7 +5,10 @@
   <img src="./assets/dashboard-debian.svg" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
 </p>
 
-<p align="center">I build reproducible infrastructure, automated delivery pipelines<br/>and tools for reliable, observable systems.</p>
+<p align="center">
+  <b>Reproducible Infrastructure &nbsp;·&nbsp; Automated Delivery &nbsp;·&nbsp; Observable Systems</b><br/>
+  <i>Engineering reliability into every layer.</i>
+</p>
 
 <p align="center"><a href="https://github.com/alilotfi23?tab=repositories">Repositories</a> · <a href="https://github.com/alilotfi23?tab=followers">Followers</a></p>
 
