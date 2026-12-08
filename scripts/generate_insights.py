@@ -12,7 +12,7 @@ USER = "alilotfi23"
 OUT = Path("assets")
 OUT.mkdir(exist_ok=True)
 TOKEN = os.getenv("GITHUB_TOKEN", "")
-TODAY = datetime.now(timezone.utc).date()
+TODAY = datetime.now(timezone.utc).date() - timedelta(days=1)
 START = TODAY - timedelta(days=364)
 
 def fetch(url, payload=None, auth=False):
@@ -67,10 +67,21 @@ def calendar():
         contributionCalendar { weeks { contributionDays { date contributionCount } } }
       } } }"""
     data = json.loads(fetch("https://api.github.com/graphql", {
-        "query": query, "variables": {"login": USER, "from": START.isoformat()+"T00:00:00Z",
-                                       "to": TODAY.isoformat()+"T23:59:59Z"}}, auth=True))
+        "query": query, "variables": {"login": USER, "from": (START-timedelta(days=1)).isoformat()+"T00:00:00Z",
+                                       "to": (TODAY+timedelta(days=1)).isoformat()+"T00:00:00Z"}}, auth=True))
     weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    return {d["date"]: d["contributionCount"] for w in weeks for d in w["contributionDays"]}
+    values = {d["date"]: d["contributionCount"] for w in weeks for d in w["contributionDays"]}
+    needed = {(START+timedelta(days=i)).isoformat() for i in range(365)}
+    if not needed.issubset(values):
+        print("GraphQL calendar dates:", len(values), min(values, default="none"), max(values, default="none"))
+        try:
+            public = json.loads(fetch(f"https://github-contributions-api.jogruber.de/v4/{USER}?y=last"))
+            values.update({d["date"]: int(d["count"]) for d in public["contributions"]})
+        except Exception as e:
+            print("Public calendar fallback:", type(e).__name__)
+    if not needed.issubset(values):
+        raise RuntimeError(f"Missing {len(needed-values.keys())} public calendar dates")
+    return values
 
 def save(name, width, height, body, title, css=""):
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img"><title>{escape(title)}</title><style>{css}</style>{body}</svg>'
