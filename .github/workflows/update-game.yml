@@ -1,0 +1,29 @@
+name: Update Space Shooter Game
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-game.yml'
+permissions:
+  contents: write
+concurrency:
+  group: space-shooter
+  cancel-in-progress: false
+jobs:
+  update-game:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
+      - uses: czl9707/gh-space-shooter@96d45ed9a790300da731b9fc49b95d697f528464 # v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: alilotfi23
+          output-path: 'assets/gh-space-shooter.gif'
+          strategy: 'random'
+          fps: '40'
+          no-amend: 'true'
