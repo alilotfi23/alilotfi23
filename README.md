@@ -8,6 +8,12 @@
   <img src="https://img.shields.io/badge/Focus-Infrastructure%20as%20Code-2dd4bf?style=flat-square&labelColor=111827" alt="Infrastructure as Code"/>
 </p>
 
+## 00 / Terminal identity
+
+<p align="center">
+  <img src="./assets/neofetch-profile.svg" width="100%" alt="Animated Neofetch terminal with pixelated profile avatar and public GitHub statistics"/>
+</p>
+
 ## 01 / Engineering profile
 
 I build infrastructure automation, cloud-native deployment workflows and tools for operating reliable systems. My public projects explore the intersection of **DevOps, cloud infrastructure, platform engineering and observability**.
@@ -32,9 +38,19 @@ I build infrastructure automation, cloud-native deployment workflows and tools f
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alilotfi23&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=2dd4bf&amp;point=60a5fa&amp;area=true&amp;area_color=2dd4bf&amp;custom_title=Contribution%20activity%20%7C%20Last%2031%20days&amp;radius=12" alt="Contribution activity over the last 31 days"/>
 </p>
+### Contribution arcade
+
 <p align="center">
-  <img width="100%" src="https://www.gitskins.com/api/section/heatmap?username=alilotfi23&amp;theme=neon" alt="Annual contribution heatmap"/>
+  <img src="./assets/contribution-arcade.svg" width="100%" alt="Animated spaceship patrol across the contribution calendar"/>
 </p>
+<p align="center"><sub>Automatic space patrol across 365 days of activity.</sub></p>
+
+### The city I built this year
+
+<p align="center">
+  <img src="./assets/contribution-city.svg" width="100%" alt="Isometric contribution city built from daily GitHub activity"/>
+</p>
+<p align="center"><sub>Every building is a day. Taller means more contributions. <a href="https://github.com/alilotfi23/alilotfi23/actions/workflows/profile-insights.yml">Daily refresh status</a>.</sub></p>
 
 <details>
 <summary><b>Language distribution &amp; repository statistics</b></summary>
