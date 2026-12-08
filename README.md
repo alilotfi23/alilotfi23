@@ -12,7 +12,7 @@
 ## `$ ls ~/toolbox`
 
 <p align="center">
-  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,python,bash&amp;theme=mac&amp;perline=6&amp;labels=1&amp;scale=0.7&amp;animate=1" width="100%" alt="ASCII technology stack — cloud, infrastructure, automation and CI/CD"/>
+  <img src="./assets/toolbox-terminal.svg" width="100%" alt="Animated toolbox: Linux, AWS, Terraform, Ansible, Packer, Docker, Kubernetes, Jenkins, Helm, Git, Python and Bash"/>
 </p>
 
 ## `$ tree ~/featured-projects -L 1`
