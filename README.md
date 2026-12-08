@@ -1,96 +1,114 @@
-<p align="center">
-  <img src="./assets/engineering-hero.svg" width="100%" alt="Ali Lotfi — DevOps and Infrastructure Engineering"/>
-</p>
+<h1 align="center">Ali Lotfi</h1>
+<p align="center"><b>DevOps &amp; Cloud Infrastructure</b><br/>
+<sub>LINUX · AUTOMATION · PLATFORM ENGINEERING · OBSERVABILITY</sub></p>
 
 <p align="center">
-  <a href="https://github.com/alilotfi23?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-2dd4bf?style=flat-square&logo=github&logoColor=white&labelColor=111827" alt="Projects"/></a>
-  <a href="https://github.com/alilotfi23?tab=followers"><img src="https://img.shields.io/github/followers/alilotfi23?style=flat-square&logo=github&label=Followers&color=60a5fa&labelColor=111827" alt="Followers"/></a>
-  <img src="https://img.shields.io/badge/Focus-Infrastructure%20as%20Code-2dd4bf?style=flat-square&labelColor=111827" alt="Infrastructure as Code"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/neofetch?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;color=1&amp;scale=0.8" width="100%" alt="GitHub neofetch — profile, repositories, stars, contributions and languages"/>
 </p>
 
-## 00 / Terminal identity
+<table>
+<tr>
+<td align="center" width="32%">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;color=1&amp;cols=48&amp;scale=0.3" width="220" alt="My profile photo rendered as animated color ASCII art"/>
+</td>
+<td width="68%" valign="middle">
+
+**`$ whoami`**
+
+I build reproducible infrastructure, cloud-native deployment workflows and tools for operating reliable systems.
+
+- **Cloud:** AWS, VMware vSphere, OpenStack
+- **Automation:** Terraform, Ansible, Packer
+- **Delivery:** Kubernetes, Docker, Jenkins
+- **Operations:** Linux, monitoring and observability
+
+[Explore repositories →](https://github.com/alilotfi23?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+## `$ tmux attach -t engineering`
 
 <p align="center">
-  <img src="./assets/neofetch-profile.svg" width="100%" alt="Animated Neofetch terminal with pixelated profile avatar and public GitHub statistics"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;scale=0.8" width="100%" alt="tmux dashboard — GitHub profile, statistics, streak, activity and languages"/>
 </p>
 
-## 01 / Engineering profile
+## `$ ls ~/toolbox`
 
-I build infrastructure automation, cloud-native deployment workflows and tools for operating reliable systems. My public projects explore the intersection of **DevOps, cloud infrastructure, platform engineering and observability**.
+<p align="center">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,ubuntu,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,githubactions,python,bash,nginx,prometheus,grafana,postgresql&amp;user=alilotfi23&amp;theme=mac&amp;perline=6&amp;labels=1&amp;scale=0.7&amp;animate=1" width="100%" alt="ASCII skills: Linux, cloud, infrastructure as code, CI/CD and monitoring"/>
+</p>
 
-| Engineering domain | What I build |
+## `$ gh repo list --featured`
+
+| Repository | Engineering focus |
 | :--- | :--- |
-| Cloud & virtualization | AWS infrastructure, VMware vSphere, OpenStack |
-| Infrastructure as Code | Reproducible provisioning with Terraform, Ansible and Packer |
-| Platform & delivery | Kubernetes, containers, Jenkins pipelines and GitOps-oriented automation |
-| Observability | System monitoring, performance tracking and operational tooling |
-
-## 02 / GitHub insights
-
-<p align="center"><sub>PUBLIC ENGINEERING ACTIVITY · LIVE DATA</sub></p>
-
-<p align="center">
-  <img width="100%" src="https://www.gitskins.com/api/section/stats?username=alilotfi23&amp;theme=neon" alt="GitHub statistics"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://streak-stats.demolab.com?user=alilotfi23&amp;theme=transparent&amp;hide_border=false&amp;border=30455B&amp;background=0B1220&amp;ring=2DD4BF&amp;fire=2DD4BF&amp;currStreakNum=F1F5F9&amp;sideNums=F1F5F9&amp;currStreakLabel=2DD4BF&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;border_radius=12" alt="Contribution streak and consistency"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alilotfi23&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=2dd4bf&amp;point=60a5fa&amp;area=true&amp;area_color=2dd4bf&amp;custom_title=Contribution%20activity%20%7C%20Last%2031%20days&amp;radius=12" alt="Contribution activity over the last 31 days"/>
-</p>
-### Contribution space shooter
-
-<p align="center">
-  <img src="./assets/gh-space-shooter.gif" width="100%" alt="GitHub contributions transformed into an animated Galaga-style space shooter"/>
-</p>
-<p align="center"><sub>Powered by <a href="https://github.com/czl9707/gh-space-shooter">gh-space-shooter</a> · Random attack strategy · Updated daily</sub></p>
-
-### The city I built this year
-
-<p align="center">
-  <img src="./assets/contribution-city.svg" width="100%" alt="Isometric contribution city built from daily GitHub activity"/>
-</p>
-<p align="center"><sub>Every building is a day. Taller means more contributions. <a href="https://github.com/alilotfi23/alilotfi23/actions/workflows/profile-insights.yml">Daily refresh status</a>.</sub></p>
+| [aws-solution-architect](https://github.com/alilotfi23/aws-solution-architect) | Terraform infrastructure for AWS services |
+| [terraform-packer-ansible-vsphere](https://github.com/alilotfi23/terraform-packer-ansible-vsphere) | Automated vSphere provisioning |
+| [Terraform-JCasC-K8s](https://github.com/alilotfi23/Terraform-JCasC-K8s) | Jenkins Configuration as Code, Helm and Kubernetes |
+| [jenkins-K8s](https://github.com/alilotfi23/jenkins-K8s) | Kubernetes delivery pipelines |
+| [Jenkins-Automation](https://github.com/alilotfi23/Jenkins-Automation) | Terraform and Ansible automation for Jenkins |
+| [OptimaWatch](https://github.com/alilotfi23/OptimaWatch) | Real-time system performance monitoring |
 
 <details>
-<summary><b>Language distribution &amp; repository statistics</b></summary>
+<summary><b>Inspect featured repositories</b></summary>
 <br/>
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=alilotfi23&amp;show_icons=true&amp;theme=transparent&amp;bg_color=0b1220&amp;title_color=2dd4bf&amp;text_color=cbd5e1&amp;icon_color=60a5fa&amp;border_color=30455b&amp;border_radius=12" alt="GitHub repository statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alilotfi23&amp;layout=compact&amp;langs_count=8&amp;theme=transparent&amp;bg_color=0b1220&amp;title_color=2dd4bf&amp;text_color=cbd5e1&amp;border_color=30455b&amp;border_radius=12" alt="Most used repository languages"/>
+  <a href="https://github.com/alilotfi23/aws-solution-architect"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/repo?repo=alilotfi23/aws-solution-architect&amp;theme=mac&amp;scale=0.7&amp;animate=1" width="100%" alt="AWS Solution Architect repository details"/></a>
+  <a href="https://github.com/alilotfi23/Terraform-JCasC-K8s"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/repo?repo=alilotfi23/Terraform-JCasC-K8s&amp;theme=mac&amp;scale=0.7&amp;animate=1" width="100%" alt="Terraform JCasC K8s repository details"/></a>
+  <a href="https://github.com/alilotfi23/OptimaWatch"><img src="https://github-readme-insight-terminal-asci.vercel.app/svg/repo?repo=alilotfi23/OptimaWatch&amp;theme=mac&amp;scale=0.7&amp;animate=1" width="100%" alt="OptimaWatch repository details"/></a>
 </p>
-<sub>Language distribution represents repository code, not individual proficiency. Public activity metrics may be cached by their providers.</sub>
 </details>
 
-## 03 / Featured engineering projects
-
-| Project | Engineering focus | Stars |
-| :--- | :--- | :---: |
-| [AWS Solution Architect](https://github.com/alilotfi23/aws-solution-architect) | AWS services and infrastructure provisioning with Terraform | ![Stars](https://img.shields.io/github/stars/alilotfi23/aws-solution-architect?style=flat-square&color=2dd4bf&label=%E2%98%85) |
-| [Terraform · Packer · Ansible · vSphere](https://github.com/alilotfi23/terraform-packer-ansible-vsphere) | Virtual infrastructure and automated provisioning | ![Stars](https://img.shields.io/github/stars/alilotfi23/terraform-packer-ansible-vsphere?style=flat-square&color=2dd4bf&label=%E2%98%85) |
-| [OptimaWatch](https://github.com/alilotfi23/OptimaWatch) | Real-time system performance monitoring | ![Stars](https://img.shields.io/github/stars/alilotfi23/OptimaWatch?style=flat-square&color=2dd4bf&label=%E2%98%85) |
-| [Terraform JCasC K8s](https://github.com/alilotfi23/Terraform-JCasC-K8s) | Jenkins Configuration as Code, Helm and Kubernetes | ![Stars](https://img.shields.io/github/stars/alilotfi23/Terraform-JCasC-K8s?style=flat-square&color=2dd4bf&label=%E2%98%85) |
-| [Jenkins K8s](https://github.com/alilotfi23/jenkins-K8s) | Kubernetes deployment through CI/CD pipelines | ![Stars](https://img.shields.io/github/stars/alilotfi23/jenkins-K8s?style=flat-square&color=2dd4bf&label=%E2%98%85) |
-| [Jenkins Automation](https://github.com/alilotfi23/Jenkins-Automation) | Automated Jenkins infrastructure with Terraform and Ansible | ![Stars](https://img.shields.io/github/stars/alilotfi23/Jenkins-Automation?style=flat-square&color=2dd4bf&label=%E2%98%85) |
-
-<p align="center"><a href="https://github.com/alilotfi23?tab=repositories">Browse all public repositories →</a></p>
-
-## 04 / Technology stack
-
-| Domain | Tools |
-| :--- | :--- |
-| Cloud & systems | <img src="https://skillicons.dev/icons?i=aws,linux&theme=dark" alt="AWS, Linux"/> |
-| Infrastructure automation | <img src="https://skillicons.dev/icons?i=terraform,ansible&theme=dark" alt="Terraform, Ansible"/> |
-| Containers & delivery | <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,githubactions,git&theme=dark" alt="Docker, Kubernetes, Jenkins, GitHub Actions, Git"/> |
-| Development & scripting | <img src="https://skillicons.dev/icons?i=python,bash&theme=dark" alt="Python, Bash"/> |
-
-## 05 / Explore more
+## `$ htop`
 
 <p align="center">
-  <a href="https://github.com/alilotfi23?tab=repositories"><img src="https://www.gitskins.com/api/section/projects?username=alilotfi23&amp;theme=neon" width="100%" alt="Public project overview"/></a>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/htop?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;lines=8&amp;scale=0.8&amp;exclude=alilotfi23" width="100%" alt="Public repositories as htop processes; metrics reflect GitHub activity, not actual CPU usage"/>
 </p>
+<sub>Repository activity shown in the style of a Linux process monitor.</sub>
+
+## `$ git log --oneline --graph`
+
+<p align="center">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/git-log?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;lines=6&amp;scale=0.8&amp;exclude=alilotfi23" width="100%" alt="Recent public commits"/>
+</p>
+
+<details>
+<summary><b>More GitHub insights — contribution graph, languages, streak, PRs and issues</b></summary>
+<br/>
+<p align="center">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/graph?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;scale=0.8" width="100%" alt="Annual contribution calendar"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/top-lang?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;top=8&amp;scale=0.8&amp;exclude=alilotfi23" width="49%" alt="Top repository languages"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/streak?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;scale=0.8" width="49%" alt="Contribution streak"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/stats?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;scale=0.8" width="100%" alt="GitHub activity statistics"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/pr-issue?user=alilotfi23&amp;theme=mac&amp;animate=1&amp;lines=6&amp;scale=0.8" width="100%" alt="Public pull requests and issues"/>
+</p>
+</details>
+
+## `$ ./contribution-city`
+
+<p align="center">
+  <img src="./assets/contribution-city.svg" width="100%" alt="3D city representing my daily GitHub contributions"/>
+</p>
+<p align="center"><sub>Every building is a day. Taller buildings represent more contributions.</sub></p>
+
+## `$ ./space-shooter`
+
+<p align="center">
+  <img src="./assets/gh-space-shooter.gif" width="100%" alt="Animated space shooter based on my GitHub contribution graph"/>
+</p>
+
+## `$ grow --bonsai`
+
+<p align="center">
+  <a href="https://github.com/egorthinks/git-bonsai"><img src="./assets/bonsai/bonsai.gif" width="310" alt="My animated pixel-art Git bonsai swaying in the wind"/></a>
+</p>
+<p align="center"><i>Small commits. Deep roots. Continuous growth.</i></p>
 
 ---
 
-<p align="center"><b>Automate the repeatable. Observe the critical. Improve continuously.</b></p>
-<p align="center"><sub>Ali Lotfi · Engineering portfolio · <a href="https://github.com/alilotfi23">GitHub</a></sub></p>
+<p align="center">
+  <b>Automate the repeatable. Observe the critical. Improve continuously.</b><br/>
+  <sub>Built with <a href="https://github.com/seuthootDev/github-readme-insight-terminal-ascii">Terminal ASCII</a> · <a href="https://github.com/czl9707/gh-space-shooter">Space Shooter</a> · <a href="https://github.com/egorthinks/git-bonsai">Git Bonsai</a></sub>
+</p>
