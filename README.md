@@ -2,7 +2,7 @@
 <p align="center"><b>DevOps &amp; Cloud Infrastructure Engineer</b></p>
 
 <p align="center">
-  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=alilotfi23&amp;theme=mac&amp;color=1&amp;cols=48&amp;scale=0.28&amp;animate=1" width="180" alt="Animated ASCII portrait of Ali Lotfi"/>
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=alilotfi23&amp;theme=mac&amp;exclude=alilotfi23&amp;scale=0.8&amp;animate=1" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
 </p>
 
 <p align="center">I build reproducible infrastructure, automated delivery pipelines<br/>and tools for reliable, observable systems.</p>
@@ -24,12 +24,6 @@
 
 <p align="center">
   <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,python,bash&amp;theme=mac&amp;perline=6&amp;labels=1&amp;scale=0.7&amp;animate=1" width="100%" alt="ASCII technology stack — cloud, infrastructure, automation and CI/CD"/>
-</p>
-
-## `$ tmux attach -t engineering`
-
-<p align="center">
-  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=alilotfi23&amp;theme=mac&amp;exclude=alilotfi23&amp;scale=0.8&amp;animate=1" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
 </p>
 
 ## Beyond the terminal
