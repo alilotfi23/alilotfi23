@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <b>Reproducible Infrastructure &nbsp;·&nbsp; Automated Delivery &nbsp;·&nbsp; Observable Systems</b><br/>
-  <i>Engineering reliability into every layer.</i>
+  <img src="./assets/about-terminal.svg" width="100%" alt="I build reproducible infrastructure, automated delivery pipelines and tools for reliable, observable systems."/>
 </p>
 
 <p align="center"><a href="https://github.com/alilotfi23?tab=repositories">Repositories</a> · <a href="https://github.com/alilotfi23?tab=followers">Followers</a></p>
