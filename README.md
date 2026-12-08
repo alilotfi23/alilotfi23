@@ -9,6 +9,12 @@
 
 <p align="center"><a href="https://github.com/alilotfi23?tab=repositories">Repositories</a> · <a href="https://github.com/alilotfi23?tab=followers">Followers</a></p>
 
+## `$ ls ~/toolbox`
+
+<p align="center">
+  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,python,bash&amp;theme=mac&amp;perline=6&amp;labels=1&amp;scale=0.7&amp;animate=1" width="100%" alt="ASCII technology stack — cloud, infrastructure, automation and CI/CD"/>
+</p>
+
 ## Featured projects
 
 | Project | Focus |
@@ -19,12 +25,6 @@
 | [Jenkins K8s](https://github.com/alilotfi23/jenkins-K8s) | Kubernetes CI/CD pipelines |
 | [Jenkins Automation](https://github.com/alilotfi23/Jenkins-Automation) | Automated Jenkins provisioning |
 | [OptimaWatch](https://github.com/alilotfi23/OptimaWatch) | System performance monitoring |
-
-## `$ ls ~/toolbox`
-
-<p align="center">
-  <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,python,bash&amp;theme=mac&amp;perline=6&amp;labels=1&amp;scale=0.7&amp;animate=1" width="100%" alt="ASCII technology stack — cloud, infrastructure, automation and CI/CD"/>
-</p>
 
 ## Beyond the terminal
 
