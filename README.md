@@ -12,7 +12,7 @@
 ## `$ ls ~/toolbox`
 
 <p align="center">
-  <img src="./assets/toolbox-terminal.svg" width="100%" alt="Animated toolbox: Linux, AWS, Terraform, Ansible, Packer, Docker, Kubernetes, Jenkins, Helm, Git, Python and Bash"/>
+  <img src="./assets/toolbox-debian.svg" width="100%" alt="Animated toolbox: Linux, AWS, Terraform, Ansible, Packer, Docker, Kubernetes, Jenkins, Helm, Git, Python and Bash"/>
 </p>
 
 ## `$ tree ~/featured-projects -L 1`
