@@ -1,0 +1,46 @@
+name: Refresh Debian dashboard
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/debian-dashboard.yml'
+permissions:
+  contents: write
+concurrency:
+  group: debian-dashboard
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch and customize original dashboard
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 60 'https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=alilotfi23&theme=mac&exclude=alilotfi23&scale=0.8&animate=1' -o /tmp/dashboard.svg
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+          s = Path('/tmp/dashboard.svg').read_text()
+          root = ET.fromstring(s)
+          assert root.tag.endswith('}svg') or root.tag == 'svg'
+          assert all(t in s for t in ('0:profile', '1:stats', '2:streak', '3:graph', '4:langs')), 'Not a valid dashboard'
+          s, n = re.subn(r'MacBook(?:[- ]Pro)?', 'Debian', s, flags=re.I)
+          assert n > 0, 'Expected hostname not found'
+          ET.fromstring(s)
+          Path('assets/dashboard-debian.svg').write_text(s)
+          PY
+      - name: Publish SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/dashboard-debian.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh Debian dashboard"
+          git pull --rebase origin main
+          git push origin HEAD:main
