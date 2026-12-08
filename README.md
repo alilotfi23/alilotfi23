@@ -15,16 +15,13 @@
   <img src="https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,python,bash&amp;theme=mac&amp;perline=6&amp;labels=1&amp;scale=0.7&amp;animate=1" width="100%" alt="ASCII technology stack — cloud, infrastructure, automation and CI/CD"/>
 </p>
 
-## Featured projects
+## `$ tree ~/featured-projects -L 1`
 
-| Project | Focus |
-| :--- | :--- |
-| [AWS Solution Architect](https://github.com/alilotfi23/aws-solution-architect) | AWS infrastructure with Terraform |
-| [Terraform · Packer · Ansible · vSphere](https://github.com/alilotfi23/terraform-packer-ansible-vsphere) | Automated virtual infrastructure |
-| [Terraform JCasC K8s](https://github.com/alilotfi23/Terraform-JCasC-K8s) | Jenkins Configuration as Code on Kubernetes |
-| [Jenkins K8s](https://github.com/alilotfi23/jenkins-K8s) | Kubernetes CI/CD pipelines |
-| [Jenkins Automation](https://github.com/alilotfi23/Jenkins-Automation) | Automated Jenkins provisioning |
-| [OptimaWatch](https://github.com/alilotfi23/OptimaWatch) | System performance monitoring |
+<p align="center">
+  <a href="https://github.com/alilotfi23?tab=repositories"><img src="./assets/featured-projects-terminal.svg" width="100%" alt="Animated terminal listing AWS Solution Architect, Terraform Packer Ansible vSphere, Terraform JCasC K8s, Jenkins K8s, Jenkins Automation and OptimaWatch"/></a>
+</p>
+
+<p align="center"><sub><a href="https://github.com/alilotfi23/aws-solution-architect">AWS</a> · <a href="https://github.com/alilotfi23/terraform-packer-ansible-vsphere">vSphere</a> · <a href="https://github.com/alilotfi23/Terraform-JCasC-K8s">JCasC</a> · <a href="https://github.com/alilotfi23/jenkins-K8s">CI/CD</a> · <a href="https://github.com/alilotfi23/Jenkins-Automation">Jenkins</a> · <a href="https://github.com/alilotfi23/OptimaWatch">OptimaWatch</a></sub></p>
 
 ## Beyond the terminal
 
