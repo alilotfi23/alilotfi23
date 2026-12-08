@@ -86,13 +86,6 @@ I build reproducible infrastructure, cloud-native deployment workflows and tools
 </p>
 </details>
 
-## `$ ./contribution-city`
-
-<p align="center">
-  <img src="./assets/contribution-city.svg" width="100%" alt="3D city representing my daily GitHub contributions"/>
-</p>
-<p align="center"><sub>Every building is a day. Taller buildings represent more contributions.</sub></p>
-
 ## `$ ./space-shooter`
 
 <p align="center">
