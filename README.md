@@ -38,12 +38,12 @@ I build infrastructure automation, cloud-native deployment workflows and tools f
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=alilotfi23&amp;bg_color=0b1220&amp;color=94a3b8&amp;line=2dd4bf&amp;point=60a5fa&amp;area=true&amp;area_color=2dd4bf&amp;custom_title=Contribution%20activity%20%7C%20Last%2031%20days&amp;radius=12" alt="Contribution activity over the last 31 days"/>
 </p>
-### Contribution arcade
+### Contribution space shooter
 
 <p align="center">
-  <img src="./assets/contribution-arcade.svg" width="100%" alt="Animated spaceship patrol across the contribution calendar"/>
+  <img src="./assets/gh-space-shooter.gif" width="100%" alt="GitHub contributions transformed into an animated Galaga-style space shooter"/>
 </p>
-<p align="center"><sub>Automatic space patrol across 365 days of activity.</sub></p>
+<p align="center"><sub>Powered by <a href="https://github.com/czl9707/gh-space-shooter">gh-space-shooter</a> · Random attack strategy · Updated daily</sub></p>
 
 ### The city I built this year
 
