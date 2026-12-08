@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="291" viewBox="0 0 900 291" role="img" aria-labelledby="title desc">
+<title id="title">Engineering toolbox</title><desc id="desc">Animated terminal listing Linux, AWS, Terraform, Ansible, Packer, Docker, Kubernetes, Jenkins, Helm, Git, Python and Bash in four categories.</desc>
+<defs><clipPath id="typing"><rect class="reveal" x="226" y="58" width="140" height="25"/></clipPath></defs>
+<style>
+.reveal{animation:type .8s steps(14,end) both}.line{animation:appear .24s both;animation-delay:var(--delay)}.done{animation:appear .3s 2.75s both}.cursor{animation:blink 1s step-end infinite}
+@keyframes type{from{width:0px}to{width:140px}}@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.reveal,.line,.done,.cursor{animation:none}}
+</style>
+<rect x="1" y="1" width="898" height="289" rx="11" fill="#282c34" stroke="#424854"/>
+<path d="M12 1H888Q899 1 899 12V39H1V12Q1 1 12 1Z" fill="#353b45"/>
+<g><circle cx="23" cy="20" r="6" fill="#ff605c"/><circle cx="43" cy="20" r="6" fill="#ffbd44"/><circle cx="63" cy="20" r="6" fill="#00ca4e"/></g>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="450" y="25" text-anchor="middle" fill="#abb2bf" font-size="13">toolbox — zsh</text>
+<text x="25" y="77" fill="#98c379" font-size="16">alilotfi23@github</text><text x="190" y="77" fill="#61afef" font-size="16">~ $</text>
+<text clip-path="url(#typing)" x="226" y="77" fill="#e5e9f0" font-size="16">ls ~/toolbox</text>
+<g class="line" style="--delay:.95s"><text x="25" y="105" fill="#61afef" font-size="16" font-weight="bold">~/toolbox</text></g>
+<g class="line" style="--delay:1.30s"><text x="25" y="134" fill="#687180" font-size="16">├──</text><text x="72" y="134" font-size="18" fill="#61afef">cloud/</text><rect x="235" y="116" width="74" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="247" y="134" fill="#98c379" font-size="16">Linux</text><rect x="321" y="116" width="54" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="333" y="134" fill="#98c379" font-size="16">AWS</text></g>
+<g class="line" style="--delay:1.62s"><text x="25" y="167" fill="#687180" font-size="16">├──</text><text x="72" y="167" font-size="18" fill="#c678dd">iac/</text><rect x="235" y="149" width="114" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="247" y="167" fill="#98c379" font-size="16">Terraform</text><rect x="361" y="149" width="94" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="373" y="167" fill="#98c379" font-size="16">Ansible</text><rect x="467" y="149" width="84" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="479" y="167" fill="#98c379" font-size="16">Packer</text></g>
+<g class="line" style="--delay:1.94s"><text x="25" y="200" fill="#687180" font-size="16">├──</text><text x="72" y="200" font-size="18" fill="#56b6c2">delivery/</text><rect x="235" y="182" width="84" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="247" y="200" fill="#98c379" font-size="16">Docker</text><rect x="331" y="182" width="124" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="343" y="200" fill="#98c379" font-size="16">Kubernetes</text><rect x="467" y="182" width="94" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="479" y="200" fill="#98c379" font-size="16">Jenkins</text><rect x="573" y="182" width="64" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="585" y="200" fill="#98c379" font-size="16">Helm</text></g>
+<g class="line" style="--delay:2.26s"><text x="25" y="233" fill="#687180" font-size="16">└──</text><text x="72" y="233" font-size="18" fill="#e5c07b">scripting/</text><rect x="235" y="215" width="54" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="247" y="233" fill="#98c379" font-size="16">Git</text><rect x="301" y="215" width="84" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="313" y="233" fill="#98c379" font-size="16">Python</text><rect x="397" y="215" width="64" height="26" rx="4" fill="#353b45" stroke="#424854"/><text x="409" y="233" fill="#98c379" font-size="16">Bash</text></g>
+<g class="done"><path d="M25 247H875" stroke="#3e4451"/><text x="25" y="271" font-size="14" fill="#abb2bf">4 categories · 12 tools</text><rect class="cursor" x="222" y="258" width="8" height="16" fill="#98c379"/><text x="875" y="271" text-anchor="end" font-size="14" fill="#98c379">exit 0</text></g>
+</g></svg>
