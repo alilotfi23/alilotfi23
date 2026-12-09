@@ -1,20 +1,21 @@
-<h1 align="center">Ali Lotfi</h1>
-<p align="center"><b>DevOps &amp; Cloud Infrastructure Engineer</b></p>
+<p align="center">
+  <a href="https://alilotfi23.github.io/"><img src="./assets/cyberpunk-header.svg" width="100%" alt="Ali Lotfi — DevOps and Cloud Infrastructure Engineer"/></a>
+</p>
 
 <p align="center">
-  <img src="./assets/dashboard-debian.svg" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
+  <img src="./assets/dashboard-cyberpunk.svg" width="100%" alt="Unified GitHub dashboard: statistics, contribution streak, activity and languages"/>
 </p>
 
 <p align="center">
   <img src="./assets/about-terminal.svg" width="100%" alt="I build reproducible infrastructure, automated delivery pipelines and tools for reliable, observable systems."/>
 </p>
 
-<p align="center"><a href="https://github.com/alilotfi23?tab=repositories">Repositories</a> · <a href="https://github.com/alilotfi23?tab=followers">Followers</a></p>
+<p align="center"><a href="https://alilotfi23.github.io/"><code>./portfolio</code></a> · <a href="https://github.com/alilotfi23?tab=repositories">Repositories</a> · <a href="https://github.com/alilotfi23?tab=followers">Followers</a></p>
 
 ## `$ ls ~/toolbox`
 
 <p align="center">
-  <img src="./assets/toolbox-debian.svg" width="100%" alt="Animated toolbox: Linux, AWS, Terraform, Ansible, Packer, Docker, Kubernetes, Jenkins, Helm, Git, Python and Bash"/>
+  <img src="./assets/toolbox-cyberpunk.svg" width="100%" alt="Animated toolbox: Linux, AWS, Terraform, Ansible, Packer, Docker, Kubernetes, Jenkins, Helm, Git, Python and Bash"/>
 </p>
 
 ## `$ tree ~/featured-projects -L 1`
@@ -25,7 +26,7 @@
 
 <p align="center"><sub><a href="https://github.com/alilotfi23/aws-solution-architect">AWS</a> · <a href="https://github.com/alilotfi23/terraform-packer-ansible-vsphere">vSphere</a> · <a href="https://github.com/alilotfi23/Terraform-JCasC-K8s">JCasC</a> · <a href="https://github.com/alilotfi23/jenkins-K8s">CI/CD</a> · <a href="https://github.com/alilotfi23/Jenkins-Automation">Jenkins</a> · <a href="https://github.com/alilotfi23/OptimaWatch">OptimaWatch</a></sub></p>
 
-## Beyond the terminal
+## `$ ./arcade && ./bonsai`
 
 <p align="center">
   <img src="./assets/gh-space-shooter.gif" width="100%" alt="Animated space shooter based on GitHub contributions"/>
