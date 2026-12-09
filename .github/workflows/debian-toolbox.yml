@@ -1,4 +1,4 @@
-name: Refresh Debian toolbox
+name: Refresh Cyberpunk Debian toolbox
 on:
   workflow_dispatch:
   schedule:
@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/debian-toolbox.yml'
+      - 'scripts/cyberpunk_terminal.py'
 permissions:
   contents: write
 concurrency:
@@ -22,25 +23,13 @@ jobs:
       - name: Fetch original ASCII skills and customize hostname
         run: |
           curl --fail --silent --show-error --retry 3 --max-time 60 'https://github-readme-insight-terminal-asci.vercel.app/svg/skills?i=linux,aws,terraform,ansible,packer,docker,k8s,jenkins,helm,git,python,bash&theme=mac&perline=6&labels=1&scale=0.7&animate=1' -o /tmp/toolbox.svg
-          python3 - <<'PY'
-          from pathlib import Path
-          import re
-          import xml.etree.ElementTree as ET
-          s = Path('/tmp/toolbox.svg').read_text()
-          root = ET.fromstring(s)
-          assert root.tag.endswith('}svg') or root.tag == 'svg'
-          assert all(t.lower() in s.lower() for t in ('terraform', 'ansible', 'docker')), 'Not a valid skills card'
-          s, n = re.subn(r'MacBook(?:[- ]Pro)?', 'Debian', s, flags=re.I)
-          assert n > 0, 'Expected hostname not found'
-          ET.fromstring(s)
-          Path('assets/toolbox-debian.svg').write_text(s)
-          PY
+          python3 scripts/cyberpunk_terminal.py /tmp/toolbox.svg assets/toolbox-cyberpunk.svg toolbox
       - name: Publish SVG
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/toolbox-debian.svg
+          git add assets/toolbox-cyberpunk.svg
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Refresh original toolbox with Debian hostname"
+          git commit -m "Refresh cyberpunk toolbox"
           git pull --rebase origin main
           git push origin HEAD:main
