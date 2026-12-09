@@ -6,19 +6,19 @@
 .line{animation:appear .24s both;animation-delay:var(--delay)}.cursor{animation:blink 1s step-end infinite}.done{animation:appear .3s 3.5s both}@keyframes appear{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}@keyframes blink{50%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.line,.cursor,.done{animation:none}.command{clip-path:none}}
 </style>
-<rect x="1" y="1" width="898" height="338" rx="11" fill="#282c34" stroke="#424854"/>
-<path d="M12 1H888Q899 1 899 12V39H1V12Q1 1 12 1Z" fill="#353b45"/>
-<g><circle cx="23" cy="20" r="6" fill="#ff605c"/><circle cx="43" cy="20" r="6" fill="#ffbd44"/><circle cx="63" cy="20" r="6" fill="#00ca4e"/></g>
-<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
-<text x="450" y="25" text-anchor="middle" fill="#abb2bf" font-size="13">featured-projects — zsh</text>
-<text x="25" y="77" fill="#98c379" font-size="16">alilotfi23@github</text><text x="190" y="77" fill="#61afef" font-size="16">~ $</text>
-<text class="command" clip-path="url(#typing)" x="221" y="77" fill="#e5e9f0" font-size="16">tree ~/featured-projects -L 1</text>
-<g class="line" style="--delay:1.2s"><text x="25" y="107" fill="#61afef" font-size="16" font-weight="bold">~/featured-projects</text></g>
-<g class="line" style="--delay:1.48s"><text x="25" y="135" fill="#687180" font-size="16">├──</text><text x="72" y="135" fill="#98c379" font-size="16">aws-solution-architect</text><text x="525" y="135" fill="#abb2bf" font-size="15">[ AWS / Terraform ]</text></g>
-<g class="line" style="--delay:1.76s"><text x="25" y="162" fill="#687180" font-size="16">├──</text><text x="72" y="162" fill="#98c379" font-size="16">terraform-packer-ansible-vsphere</text><text x="525" y="162" fill="#abb2bf" font-size="15">[ vSphere / IaC ]</text></g>
-<g class="line" style="--delay:2.04s"><text x="25" y="189" fill="#687180" font-size="16">├──</text><text x="72" y="189" fill="#98c379" font-size="16">Terraform-JCasC-K8s</text><text x="525" y="189" fill="#abb2bf" font-size="15">[ Jenkins / Kubernetes ]</text></g>
-<g class="line" style="--delay:2.32s"><text x="25" y="216" fill="#687180" font-size="16">├──</text><text x="72" y="216" fill="#98c379" font-size="16">jenkins-K8s</text><text x="525" y="216" fill="#abb2bf" font-size="15">[ CI/CD / Kubernetes ]</text></g>
-<g class="line" style="--delay:2.60s"><text x="25" y="243" fill="#687180" font-size="16">├──</text><text x="72" y="243" fill="#98c379" font-size="16">Jenkins-Automation</text><text x="525" y="243" fill="#abb2bf" font-size="15">[ Terraform / Ansible ]</text></g>
-<g class="line" style="--delay:2.88s"><text x="25" y="270" fill="#687180" font-size="16">└──</text><text x="72" y="270" fill="#98c379" font-size="16">OptimaWatch</text><text x="525" y="270" fill="#abb2bf" font-size="15">[ System monitoring ]</text></g>
-<g class="done"><path d="M25 292H875" stroke="#3e4451"/><text x="25" y="316" font-size="14" fill="#abb2bf">6 repositories</text><text x="875" y="316" text-anchor="end" font-size="14" fill="#98c379">exit 0</text><rect class="cursor" x="155" y="303" width="8" height="16" fill="#98c379"/></g>
+<rect x="1" y="1" width="898" height="338" rx="2" fill="#080b13" stroke="#00f4df"/>
+<path d="M2 1H887L899 13V39H1V2Z" fill="#101b28"/>
+<g><rect x="19" y="16" width="8" height="8" transform="rotate(45 23 20)" fill="#ff559e"/><rect x="39" y="16" width="8" height="8" transform="rotate(45 43 20)" fill="#f9ed45"/><rect x="59" y="16" width="8" height="8" transform="rotate(45 63 20)" fill="#00f4df"/></g>
+<path d="M1 39H899" stroke="#00f4df" stroke-opacity=".35"/><path d="M850 1H887L899 13V27" fill="none" stroke="#f9ed45" stroke-width="2"/><path d="M1 45V62" stroke="#ff559e" stroke-width="3"/><g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="450" y="25" text-anchor="middle" fill="#a2b3c8" font-size="13">featured-projects // Debian</text>
+<text x="25" y="77" fill="#00f4df" font-size="16">alilotfi23@Debian</text><text x="190" y="77" fill="#ff559e" font-size="16">~ $</text>
+<text class="command" clip-path="url(#typing)" x="221" y="77" fill="#e8f4ff" font-size="16">tree ~/featured-projects -L 1</text>
+<g class="line" style="--delay:1.2s"><text x="25" y="107" fill="#ff559e" font-size="16" font-weight="bold">~/featured-projects</text></g>
+<g class="line" style="--delay:1.48s"><text x="25" y="135" fill="#70869d" font-size="16">├──</text><text x="72" y="135" fill="#00f4df" font-size="16">aws-solution-architect</text><text x="525" y="135" fill="#a2b3c8" font-size="15">[ AWS / Terraform ]</text></g>
+<g class="line" style="--delay:1.76s"><text x="25" y="162" fill="#70869d" font-size="16">├──</text><text x="72" y="162" fill="#00f4df" font-size="16">terraform-packer-ansible-vsphere</text><text x="525" y="162" fill="#a2b3c8" font-size="15">[ vSphere / IaC ]</text></g>
+<g class="line" style="--delay:2.04s"><text x="25" y="189" fill="#70869d" font-size="16">├──</text><text x="72" y="189" fill="#00f4df" font-size="16">Terraform-JCasC-K8s</text><text x="525" y="189" fill="#a2b3c8" font-size="15">[ Jenkins / Kubernetes ]</text></g>
+<g class="line" style="--delay:2.32s"><text x="25" y="216" fill="#70869d" font-size="16">├──</text><text x="72" y="216" fill="#00f4df" font-size="16">jenkins-K8s</text><text x="525" y="216" fill="#a2b3c8" font-size="15">[ CI/CD / Kubernetes ]</text></g>
+<g class="line" style="--delay:2.60s"><text x="25" y="243" fill="#70869d" font-size="16">├──</text><text x="72" y="243" fill="#00f4df" font-size="16">Jenkins-Automation</text><text x="525" y="243" fill="#a2b3c8" font-size="15">[ Terraform / Ansible ]</text></g>
+<g class="line" style="--delay:2.88s"><text x="25" y="270" fill="#70869d" font-size="16">└──</text><text x="72" y="270" fill="#00f4df" font-size="16">OptimaWatch</text><text x="525" y="270" fill="#a2b3c8" font-size="15">[ System monitoring ]</text></g>
+<g class="done"><path d="M25 292H875" stroke="#32465b"/><text x="25" y="316" font-size="14" fill="#a2b3c8">6 repositories</text><text x="875" y="316" text-anchor="end" font-size="14" fill="#00f4df">exit 0</text><rect class="cursor" x="155" y="303" width="8" height="16" fill="#00f4df"/></g>
 </g></svg>
