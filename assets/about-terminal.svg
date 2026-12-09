@@ -8,14 +8,14 @@
 @media(prefers-reduced-motion:reduce){.command,.line1,.line2,.ready,.cursor{animation:none}}
 </style>
 <defs><clipPath id="typing"><rect class="command" x="226" y="52" width="160" height="24"/></clipPath></defs>
-<rect x="1" y="1" width="898" height="164" rx="11" fill="#282c34" stroke="#424854"/>
-<path d="M12 1H888Q899 1 899 12V39H1V12Q1 1 12 1Z" fill="#353b45"/>
-<circle cx="23" cy="20" r="6" fill="#ff605c"/><circle cx="43" cy="20" r="6" fill="#ffbd44"/><circle cx="63" cy="20" r="6" fill="#00ca4e"/>
-<g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
-<text x="450" y="25" text-anchor="middle" fill="#abb2bf" font-size="13">about — Debian</text>
-<text x="25" y="70" fill="#98c379" font-size="16">alilotfi23@Debian</text><text x="190" y="70" fill="#61afef" font-size="16">~ $</text>
-<text x="226" y="70" fill="#e5e9f0" font-size="16" clip-path="url(#typing)">cat about.txt</text>
-<text class="line1" x="25" y="99" font-size="16" fill="#abb2bf">I build <tspan fill="#98c379">reproducible infrastructure</tspan>, <tspan fill="#61afef">automated delivery pipelines</tspan></text>
-<text class="line2" x="25" y="122" font-size="16" fill="#abb2bf">and tools for <tspan fill="#e5c07b">reliable, observable systems.</tspan></text>
-<g class="ready"><text x="25" y="149" fill="#98c379" font-size="16">$</text><rect class="cursor" x="44" y="135" width="8" height="16" fill="#98c379"/></g>
+<rect x="1" y="1" width="898" height="164" rx="2" fill="#080b13" stroke="#00f4df"/>
+<path d="M2 1H887L899 13V39H1V2Z" fill="#101b28"/>
+<rect x="19" y="16" width="8" height="8" transform="rotate(45 23 20)" fill="#ff559e"/><rect x="39" y="16" width="8" height="8" transform="rotate(45 43 20)" fill="#f9ed45"/><rect x="59" y="16" width="8" height="8" transform="rotate(45 63 20)" fill="#00f4df"/>
+<path d="M1 39H899" stroke="#00f4df" stroke-opacity=".35"/><path d="M850 1H887L899 13V27" fill="none" stroke="#f9ed45" stroke-width="2"/><path d="M1 45V62" stroke="#ff559e" stroke-width="3"/><g font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace">
+<text x="450" y="25" text-anchor="middle" fill="#a2b3c8" font-size="13">about // Debian</text>
+<text x="25" y="70" fill="#00f4df" font-size="16">alilotfi23@Debian</text><text x="190" y="70" fill="#ff559e" font-size="16">~ $</text>
+<text x="226" y="70" fill="#e8f4ff" font-size="16" clip-path="url(#typing)">cat about.txt</text>
+<text class="line1" x="25" y="99" font-size="16" fill="#a2b3c8">I build <tspan fill="#00f4df">reproducible infrastructure</tspan>, <tspan fill="#ff559e">automated delivery pipelines</tspan></text>
+<text class="line2" x="25" y="122" font-size="16" fill="#a2b3c8">and tools for <tspan fill="#f9ed45">reliable, observable systems.</tspan></text>
+<g class="ready"><text x="25" y="149" fill="#00f4df" font-size="16">$</text><rect class="cursor" x="44" y="135" width="8" height="16" fill="#00f4df"/></g>
 </g></svg>
